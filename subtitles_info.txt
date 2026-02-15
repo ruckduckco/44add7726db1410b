@@ -1,0 +1,18 @@
+# Subtitles for [Toonworld4all] Ghost in the Shell S.A.C. 2nd GIG S02E09 1080p HEVC 10bit AMZN WEB-DL Multi Audio DDP2.0 ESub
+
+Language: eng
+Title: Toonworld4all.me
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/2786a92ff310662e051d28557e1bde8e.ass
+Filename: c350648785e17db7_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English [Full]
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/915ed8f45e95962b9badf5d4d1287979.srt
+Filename: 8d9d930639a5aa67_eng_1.srt
+
+--------------------------------------------------------------------------------
+
